@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: mamas-kitchen
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/mamas_kitchen?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata
+    username: root
+    password: manager
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    open-in-view: false
+
+server:
+  port: 8080
