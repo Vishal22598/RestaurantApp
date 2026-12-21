@@ -20,10 +20,6 @@ public class HealthController {
         );
     }
 
-
-    @GetMapping("/test-error")
-    public ApiResponse<Void> testError() {
-        throw new ResourceNotFoundException("Test resource not found!");
-    }
+    
 
 }
