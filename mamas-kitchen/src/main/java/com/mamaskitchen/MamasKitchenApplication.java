@@ -4,7 +4,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class dMamasKitchenApplication {
+public class MamasKitchenApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(MamasKitchenApplication.class, args);
